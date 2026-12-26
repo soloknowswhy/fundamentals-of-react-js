@@ -6,6 +6,7 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const greeting = <h1>Welcome to React Basics Course!</h1>
 
   return (
     <>
@@ -16,7 +17,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          {greeting}
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
