@@ -35,8 +35,8 @@ A progress tracker for my **Fundamentals of React.js** course modules, assignmen
 
 ### Module 2: React Basics
 - [x] Assignment 1
-- [ ] Assignment 2
-- [ ] Assignment 3
+- [x] Assignment 2
+- [x] Assignment 3
 - [ ] Assignment 4
 - [ ] Assignment 5
 - [ ] Assignment 6
