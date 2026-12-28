@@ -43,14 +43,14 @@ A progress tracker for my **Fundamentals of React.js** course modules, assignmen
 - [x] Quiz
 
 ### Module 3: React Hooks
-- [ ] Assignment 1
-- [ ] Assignment 2
-- [ ] Assignment 3
-- [ ] Assignment 4
-- [ ] Quiz
+- [x] Assignment 1
+- [x] Assignment 2
+- [x] Assignment 3
+- [x] Assignment 4
+- [x] Quiz
 
 ### Module 4: Component Architecture
-- [ ] Assignment 1
+- [x] Assignment 1
 - [ ] Assignment 2
 - [ ] Assignment 3
 - [ ] Assignment 4
