@@ -53,7 +53,7 @@ A progress tracker for my **Fundamentals of React.js** course modules, assignmen
 - [x] Assignment 1
 - [x] Assignment 2
 - [x] Assignment 3
-- [ ] Assignment 4
+- [x] Assignment 4
 - [ ] Assignment 5
 - [ ] Quiz
 

@@ -1,0 +1,9 @@
+.box {
+  padding: 1.25rem;
+  margin-top: 1rem;
+  border-radius: 10px;
+  border: 2px solid #2563eb;
+  background-color: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 500;
+}
