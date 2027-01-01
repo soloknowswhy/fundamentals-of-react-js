@@ -18,7 +18,7 @@ A progress tracker for my **Fundamentals of React.js** course modules, assignmen
 | **Module 2** | React Basics | Completed | 7 / 7 |
 | **Module 3** | React Hooks | Completed | 5 / 5 |
 | **Module 4** | Component Architecture | Completed | 6 / 6 |
-| **Module 5** | Routing & Forms | Started | 1 / 4 |
+| **Module 5** | Routing & Forms | Started | 2 / 4 |
 
 ---
 
@@ -59,7 +59,7 @@ A progress tracker for my **Fundamentals of React.js** course modules, assignmen
 
 ### Module 5: Routing & Forms
 - [x] Assignment 1
-- [ ] Assignment 2
+- [x] Assignment 2
 - [ ] Assignment 3
 - [ ] Quiz
 
